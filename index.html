@@ -2,99 +2,192 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Hoy es tu día</title>
+<title>Para tu cumpleaños ✨</title>
 <style>
-    body {
-        margin: 0;
-        height: 100vh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
-        font-family: 'Georgia', serif;
-        color: #f2f2f2;
-        overflow: hidden;
-    }
 
-    .card {
-        max-width: 520px;
-        padding: 45px;
-        text-align: center;
-        background: rgba(255,255,255,0.06);
-        backdrop-filter: blur(12px);
-        border-radius: 22px;
-        box-shadow: 0 0 50px rgba(0,0,0,0.5);
-        animation: fadeIn 2s ease;
-    }
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fad0c4, #ffdde1);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+    overflow-x: hidden;
+    color: #444;
+}
 
-    @keyframes fadeIn {
-        from { opacity: 0; transform: translateY(25px); }
-        to { opacity: 1; transform: translateY(0); }
-    }
+@keyframes gradient {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
 
-    .title {
-        font-size: 20px;
-        letter-spacing: 3px;
-        margin-bottom: 25px;
-        opacity: 0.7;
-        text-transform: lowercase;
-    }
+.container {
+    max-width: 700px;
+    margin: auto;
+    padding: 60px 30px;
+    text-align: center;
+}
 
-    .text {
-        font-size: 18px;
-        line-height: 1.9;
-    }
+h1 {
+    font-size: 40px;
+    color: #e75480;
+    text-shadow: 0 0 15px rgba(231,84,128,0.4);
+    margin-bottom: 40px;
+}
 
-    .signature {
-        margin-top: 35px;
-        font-style: italic;
-        opacity: 0.7;
-    }
+.section {
+    margin-bottom: 50px;
+    font-size: 18px;
+    line-height: 1.9;
+    background: rgba(255,255,255,0.6);
+    padding: 30px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: fadeInUp 2s ease forwards;
+    opacity: 0;
+}
 
-    .cursor {
-        display: inline-block;
-        width: 8px;
-        height: 18px;
-        background: #f2f2f2;
-        animation: blink 1s infinite;
-        vertical-align: bottom;
-        margin-left: 4px;
-    }
+.section:nth-child(2){animation-delay: 0.5s;}
+.section:nth-child(3){animation-delay: 1s;}
+.section:nth-child(4){animation-delay: 1.5s;}
+.section:nth-child(5){animation-delay: 2s;}
 
-    @keyframes blink {
-        0%, 50%, 100% { opacity: 1; }
-        25%, 75% { opacity: 0; }
-    }
+@keyframes fadeInUp {
+    from {transform: translateY(30px); opacity:0;}
+    to {transform: translateY(0); opacity:1;}
+}
+
+button {
+    padding: 15px 30px;
+    border-radius: 30px;
+    border: none;
+    background: #e75480;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff85a2;
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+    margin-top: 30px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.footer {
+    margin-top: 80px;
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: rise 8s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes rise {
+    0% {transform: translateY(0);}
+    100% {transform: translateY(-100vh);}
+}
+
 </style>
 </head>
 <body>
 
-<div class="card">
-    <div class="title">hoy cumples años</div>
+<div class="container">
 
-    <div class="text">
-        Y no voy a desearte cosas genéricas.<br><br>
+<h1>Hoy cumples años ✨</h1>
 
-        Prefiero desearte claridad.<br>
-        Ideas que te emocionen.<br>
-        Conversaciones que te reten.<br><br>
+<div class="section">
+No voy a desearte lo típico.  
+No voy a decir “que todos tus sueños se cumplan” sin saber cuáles son.  
 
-        Que este nuevo año te encuentre<br>
-        más tú que nunca.<br><br>
-
-        Y si puedo pedir algo egoísta,<br>
-        que me dejes seguir siendo parte<br>
-        de tus días normales.<br><br>
-
-        Porque entre tantas personas,<br>
-        tú sigues siendo mi pensamiento recurrente.<span class="cursor"></span>
-    </div>
-
-    <div class="signature">
-        feliz vuelta al sol ✨  
-        tqm, sin ruido.
-    </div>
+Prefiero desearte cosas más reales.  
+Que te despiertes con ganas.  
+Que encuentres conversaciones que te reten.  
+Que tengas días que te hagan sentir orgulloso de quién eres.
 </div>
+
+<div class="section">
+Este nuevo año no es solo un número más.  
+Es otra versión tuya que empieza.  
+
+Y honestamente, me gusta verte crecer.  
+Me gusta tu forma de pensar.  
+Tu manera tranquila de analizar todo.  
+Tu inteligencia que no necesita presumirse.
+</div>
+
+<div class="section">
+No sé en qué momento empezaste a importarme más de lo normal.  
+Ni cuándo empecé a esperar tus mensajes.  
+
+Pero aquí estoy.  
+Escribiéndote algo largo porque sí.  
+Porque quería que sintieras que alguien  
+se tomó el tiempo de hacer algo diferente para ti.
+</div>
+
+<div class="section">
+Si pudiera pedir algo egoísta en tu cumpleaños,  
+pediría seguir siendo parte de tus días simples.  
+De tus pensamientos random.  
+De tus planes futuros.  
+
+No necesito promesas grandes.  
+Solo constancia.  
+Solo intención.
+</div>
+
+<button onclick="mostrar()">Haz clic aquí</button>
+
+<div id="extra" class="hidden">
+Este año quiero que te pasen cosas buenas.  
+Pero también quiero estar cuando te pasen.  
+
+Feliz vuelta al sol 🤍  
+Eres más especial de lo que aparentas.  
+
+Y sí…  
+te quiero mucho.
+</div>
+
+<div class="footer">
+Hecho con intención. No por obligación.
+</div>
+
+</div>
+
+<script>
+function mostrar() {
+    document.getElementById("extra").style.display = "block";
+}
+
+function crearCorazon(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "🤍";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 5 + 5) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(crearCorazon, 800);
+</script>
 
 </body>
 </html>
