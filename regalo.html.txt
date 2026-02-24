@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Hoy es tu día</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+        font-family: 'Georgia', serif;
+        color: #f2f2f2;
+        overflow: hidden;
+    }
+
+    .card {
+        max-width: 520px;
+        padding: 45px;
+        text-align: center;
+        background: rgba(255,255,255,0.06);
+        backdrop-filter: blur(12px);
+        border-radius: 22px;
+        box-shadow: 0 0 50px rgba(0,0,0,0.5);
+        animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(25px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .title {
+        font-size: 20px;
+        letter-spacing: 3px;
+        margin-bottom: 25px;
+        opacity: 0.7;
+        text-transform: lowercase;
+    }
+
+    .text {
+        font-size: 18px;
+        line-height: 1.9;
+    }
+
+    .signature {
+        margin-top: 35px;
+        font-style: italic;
+        opacity: 0.7;
+    }
+
+    .cursor {
+        display: inline-block;
+        width: 8px;
+        height: 18px;
+        background: #f2f2f2;
+        animation: blink 1s infinite;
+        vertical-align: bottom;
+        margin-left: 4px;
+    }
+
+    @keyframes blink {
+        0%, 50%, 100% { opacity: 1; }
+        25%, 75% { opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="title">hoy cumples años</div>
+
+    <div class="text">
+        Y no voy a desearte cosas genéricas.<br><br>
+
+        Prefiero desearte claridad.<br>
+        Ideas que te emocionen.<br>
+        Conversaciones que te reten.<br><br>
+
+        Que este nuevo año te encuentre<br>
+        más tú que nunca.<br><br>
+
+        Y si puedo pedir algo egoísta,<br>
+        que me dejes seguir siendo parte<br>
+        de tus días normales.<br><br>
+
+        Porque entre tantas personas,<br>
+        tú sigues siendo mi pensamiento recurrente.<span class="cursor"></span>
+    </div>
+
+    <div class="signature">
+        feliz vuelta al sol ✨  
+        tqm, sin ruido.
+    </div>
+</div>
+
+</body>
+</html>
